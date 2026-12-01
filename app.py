@@ -18,13 +18,13 @@ APP_PASSWORD = "tguildtguild"
 # USD and IDR are separate price lists, not exchange-rate conversions.
 # Update the IDR values and renewal amounts to your latest official prices.
 PRODUCTS = {
-    "GuildPack 1": {"USD": 1050, "IDR": 0},
-    "GuildPack 2": {"USD": 1350, "IDR": 0},
-    "GuildPack 3": {"USD": 1650, "IDR": 0},
-    "PersonalGuild Beginner": {"USD": 150, "IDR": 0},
-    "PersonalGuild Intermediate": {"USD": 550, "IDR": 0},
-    "PersonalGuild Advanced": {"USD": 1400, "IDR": 0},
-    "GuildPack Renewal": {"USD": 0, "IDR": 0},
+    "GuildPack 1": {"USD": 1050, "IDR": 1.150.000},
+    "GuildPack 2": {"USD": 1350, "IDR": 1.550.000},
+    "GuildPack 3": {"USD": 1650, "IDR": 2.000.000},
+    "PersonalGuild Beginner": {"USD": 150, "IDR": 650.000},
+    "PersonalGuild Intermediate": {"USD": 550, "IDR": 950.000},
+    "PersonalGuild Advanced": {"USD": 1400, "IDR": 1.350.000},
+    "GuildPack Renewal": {"USD": 375, "IDR": 850.000},
     "PersonalGuild Renewal": {"USD": 0, "IDR": 0},
 }
 
